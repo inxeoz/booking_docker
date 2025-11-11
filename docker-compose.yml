@@ -1,0 +1,36 @@
+services:
+  approver:
+    build:
+      context: ./
+      dockerfile: Dockerfile
+      args:
+        APP_PATH: approver
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+    environment:
+      - API_BASE=${API_BASE:-http://your-default-api-url}
+
+  attender:
+    build:
+      context: ./
+      dockerfile: Dockerfile
+      args:
+        APP_PATH: attender
+    ports:
+      - "3001:3000"
+    restart: unless-stopped
+    environment:
+      - API_BASE=${API_BASE:-http://your-default-api-url}
+
+  devotee:
+    build:
+      context: ./
+      dockerfile: Dockerfile
+      args:
+        APP_PATH: devoteee
+    ports:
+      - "3002:3000"
+    restart: unless-stopped
+    environment:
+      - API_BASE=${API_BASE:-http://your-default-api-url}
