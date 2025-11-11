@@ -1,0 +1,9 @@
+[submodule "approver"]
+	path = approver
+	url = https://github.com/inxeoz/approver_darshan_booking.git
+[submodule "attender"]
+	path = attender
+	url = https://github.com/inxeoz/attender_darshan_booking.git
+[submodule "devoteee"]
+	path = devoteee
+	url = https://github.com/inxeoz/devoteee_darshan_booking.git
